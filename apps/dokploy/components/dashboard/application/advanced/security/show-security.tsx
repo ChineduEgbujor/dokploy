@@ -11,6 +11,7 @@ import { api } from "@/utils/api";
 import { LockKeyhole, Trash2 } from "lucide-react";
 import { toast } from "sonner";
 import { HandleSecurity } from "./handle-security";
+import { ToggleVisibilityInput } from "@/components/shared/toggle-visibility-input";
 
 interface Props {
 	applicationId: string;
@@ -67,11 +68,12 @@ export const ShowSecurity = ({ applicationId }: Props) => {
 												</span>
 											</div>
 											<div className="flex flex-col gap-1">
-												<span className="font-medium">Password</span>
-												<span className="text-sm text-muted-foreground">
-													{security.password}
-												</span>
-											</div>
+                                                <span className="font-medium">Password</span>
+                                                <ToggleVisibilityInput 
+                                                    value={security.password}  
+                                                    disabled 
+                                                />
+                                            </div>
 										</div>
 										<div className="flex flex-row gap-2">
 											<HandleSecurity
