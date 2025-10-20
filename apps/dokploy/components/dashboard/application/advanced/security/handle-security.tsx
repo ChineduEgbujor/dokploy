@@ -151,7 +151,11 @@ export const HandleSecurity = ({
 									<FormItem>
 										<FormLabel>Password</FormLabel>
 										<FormControl>
-											<Input placeholder="test" {...field} />
+											<Input
+												type="password"
+												placeholder="••••••••"
+												{...field}
+											/>
 										</FormControl>
 
 										<FormMessage />
